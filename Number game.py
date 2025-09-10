@@ -1,4 +1,4 @@
-import random
+import randomh
 playing=True
 number=str(random.randint(10,20))
 print("I will generate a number frm 10 to 20 and you have to guess the the number oner didt at a time")
